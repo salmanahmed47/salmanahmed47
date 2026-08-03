@@ -77,16 +77,12 @@ I help businesses turn ideas into pixel-perfect, fast, conversion-ready websites
 ### GitHub stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=salmanahmed47&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="180" src="https://github-readme-phi.vercel.app/api?username=salmanahmed47&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
   <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=salmanahmed47&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=salmanahmed47&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=salmanahmed47&theme=tokyonight&no-frame=true&row=1&column=7" />
+  <img src="https://github-readme-phi.vercel.app/api/top-langs/?username=salmanahmed47&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
 ---
