@@ -12,9 +12,9 @@
 
 <p align="center">
   <a href="https://salmanahmed.tech"><img src="https://img.shields.io/badge/Portfolio-salmanahmed.tech-2F81F7?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/salman-ahmed-web-designer/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:hello@salmanahmed.tech"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=2F81F7" />
+  <img src="https://komarev.com/ghpvc/?username=salmanahmed47&style=for-the-badge&color=2F81F7" />
 </p>
 
 ---
@@ -77,17 +77,25 @@ I help businesses turn ideas into pixel-perfect, fast, conversion-ready websites
 ### GitHub stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=salmanahmed47&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=salmanahmed47&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=salmanahmed47&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&row=1&column=7" />
+  <img src="https://github-profile-trophy.vercel.app/?username=salmanahmed47&theme=tokyonight&no-frame=true&row=1&column=7" />
 </p>
+
+---
+
+### 🚀 Things I've shipped
+
+- 📝 **[Sticky Notes Anywhere](https://chromewebstore.google.com/detail/lcbhabpfifdcheanbbmdokkoolfcfkao)** — a Chrome extension (Manifest V3) that drops draggable sticky notes on any webpage, with optional cloud sync and a web dashboard. Live on the Chrome Web Store & launched on Product Hunt · [about](https://salmanahmed.tech/tools/sticky-notes-chrome-extension/)
+- ✍️ **[LinkedIn Text Formatter](https://salmanahmed.tech/tools/linkedin-post-formatter/)** — turns plain text into **bold**, *italic* & 20+ font styles for LinkedIn (no sign-up). Part of a free suite: [character counter](https://salmanahmed.tech/tools/linkedin-character-counter/) · [post preview](https://salmanahmed.tech/tools/linkedin-post-preview/) · [hashtag generator](https://salmanahmed.tech/tools/linkedin-hashtag-generator/)
+- 🌐 **[salmanahmed.tech](https://salmanahmed.tech)** — my portfolio + free-tools site, built in Next.js and ranking #1 for "WordPress developer in Pakistan"
 
 ---
 
@@ -96,7 +104,7 @@ I help businesses turn ideas into pixel-perfect, fast, conversion-ready websites
 - 🏗️ Building **Desprot Design** (custom WordPress + Elementor + GSAP for an Amazon design agency)
 - 🚀 Scaling [salmanahmed.tech](https://salmanahmed.tech) and ranking for "WordPress Website Developer"
 - 🎨 Cooking up **Flavor**, a premium WordPress theme
-- 🧰 Side experiments with Chrome extensions (MV3) and React tooling
+- 🧩 Building more free tools for developers & marketers — Chrome extensions (MV3) + React web apps
 - ✍️ Posting on LinkedIn about real freelance lessons, not motivational fluff
 
 ---
