@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="76" viewBox="0 0 680 76" role="img" aria-labelledby="title desc">
+  <title id="title">What I build</title>
+  <desc id="desc">Custom websites for enquiries, dashboards for daily work, and storefronts for online sales.</desc>
+  <style>
+    .line { fill: #fff6eb; font: 23px ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .reveal { animation: type 12s steps(32, end) infinite; clip-path: inset(0 100% 0 0); }
+    .second { animation-delay: -8s; }
+    .third { animation-delay: -4s; }
+    @keyframes type {
+      0% { clip-path: inset(0 100% 0 0); }
+      11%, 29% { clip-path: inset(0 0 0 0); }
+      33%, 100% { clip-path: inset(0 100% 0 0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { animation: none; }
+      .first { clip-path: none; }
+    }
+  </style>
+  <rect width="680" height="76" rx="12" fill="#191817"/>
+  <path d="m25 32 7 6-7 6" stroke="#ff6748" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g transform="translate(52 0)" class="line">
+    <g class="reveal first"><text y="46">Custom websites for enquiries</text></g>
+    <g class="reveal second"><text y="46">Dashboards for daily work</text></g>
+    <g class="reveal third"><text y="46">Storefronts for online sales</text></g>
+  </g>
+</svg>
