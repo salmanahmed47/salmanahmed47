@@ -1,4 +1,4 @@
-# Salman Ahmed
+[![Salman Ahmed — web designer and developer](./assets/split-star.png)](https://salmanahmed.tech/)
 
 I’m a web designer and developer based in Karachi. I build websites that help businesses win enquiries and online stores that make buying straightforward. I also build custom dashboards so teams can see what came in, what needs attention and who’s following up.
 
@@ -21,7 +21,7 @@ I also build tools I use in my own work, including a [LinkedIn text formatter](h
 
 ## GitHub stats
 
-![GitHub profile views](https://komarev.com/ghpvc/?username=salmanahmed47&style=for-the-badge&color=2F81F7)
+![GitHub profile views](https://komarev.com/ghpvc/?username=salmanahmed47&style=for-the-badge&color=ff4220)
 
 <p>
   <img src="https://github-readme-phi.vercel.app/api?username=salmanahmed47&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true" alt="GitHub activity statistics for Salman Ahmed" width="405" />

@@ -17,7 +17,7 @@
     }
   </style>
   <rect width="680" height="76" rx="12" fill="#191817"/>
-  <path d="m25 32 7 6-7 6" stroke="#ff6748" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="m25 32 7 6-7 6" stroke="#ff4220" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
   <g transform="translate(52 0)" class="line">
     <g class="reveal first"><text y="46">Custom websites for enquiries</text></g>
     <g class="reveal second"><text y="46">Dashboards for daily work</text></g>
